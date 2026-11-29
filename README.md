@@ -156,8 +156,6 @@
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30d/512.gif" alt="🌍" width="32" /> Latest AI News
 
-*Refreshed automatically every 6 hours by a GitHub Action.*
-
 <!-- BLOG-POST-LIST:START -->
 - [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera)
 - [Android’s DIY widgets are a bit of vibe-coding fun](https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini)
@@ -170,8 +168,6 @@
 <img src="./icon/rainbow-line.gif" width="100%" alt="" />
 
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c1/512.gif" alt="🏁" width="32" /> The AI Model Race
-
-*Snapshot: late November 2026.*
 
 | Date | Model | Company |
 | --- | --- | --- |
