@@ -17,6 +17,6 @@ jobs:
       - name: Pull latest AI headlines into README
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://techcrunch.com/category/artificial-intelligence/feed/,https://www.theverge.com/rss/ai-artificial-intelligence/index.xml,https://huggingface.co/blog/feed.xml"
+          feed_list: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml,https://huggingface.co/blog/feed.xml"
           max_post_count: 6
           commit_message: "Update latest AI news"
