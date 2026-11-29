@@ -1,0 +1,22 @@
+name: Latest AI news
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pull latest AI headlines into README
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://techcrunch.com/category/artificial-intelligence/feed/,https://www.theverge.com/rss/ai-artificial-intelligence/index.xml,https://huggingface.co/blog/feed.xml"
+          max_post_count: 6
+          commit_message: "Update latest AI news"

@@ -154,6 +154,34 @@
 
 <img src="./icon/rainbow-line.gif" width="100%" alt="" />
 
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30d/512.gif" alt="🌍" width="32" /> Latest AI News
+
+*Refreshed automatically every 6 hours by a GitHub Action.*
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+<img src="./icon/rainbow-line.gif" width="100%" alt="" />
+
+## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3c1/512.gif" alt="🏁" width="32" /> The AI Model Race
+
+*Snapshot: late November 2026.*
+
+| Date | Model | Company |
+| --- | --- | --- |
+| Nov 27 | DeepSeek V4 Pro | DeepSeek |
+| Nov 20 | Kimi K3.1 Pro Prime | Moonshot AI |
+| Nov 18 | Gemini 4 Neon | Google |
+| Nov 17 | GPT-6.2 Astra and Sol | OpenAI |
+| Nov 16 | Qwen4-Max | Alibaba |
+| Nov 10–12 | Gemini 4 Carbon and Hydrogen | Google |
+| Nov 9 | Claude Fable 5.2 and Mythos 5.2 | Anthropic |
+| Oct 29 | Mistral Large 4 | Mistral AI |
+| Oct 12 | Muse Wonder | Meta |
+| Sep 21 | Grok 4.7 | xAI |
+
+<img src="./icon/rainbow-line.gif" width="100%" alt="" />
+
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f91d/512.gif" alt="🤝" width="32" /> Connect with me
 <p align="center">
   <a href="https://www.linkedin.com/in/deven-kalathiya/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Deven_Kalathiya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
