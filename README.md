@@ -6,7 +6,7 @@
   <a href="https://github.com/deven1003"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=36BCF7&center=true&vCenter=true&width=700&lines=%F0%9F%A4%96+Agentic+AI+%26+DevOps+Engineer;%E2%98%81%EF%B8%8F+Cloud+%2B+GenAI;Building+agents+with+LangGraph%2C+MCP+%26+Claude" alt="Agentic AI & DevOps Engineer · Cloud + GenAI" /></a>
 </p>
 
-<h3 align="center"><a href="#certifications">☁️ 4× AWS Certified · 🪟 1× Microsoft Certified</a></h3>
+<h3 align="center"><a href="#certifications">☁️ 5× AWS Certified · 🪟 1× Microsoft Certified</a></h3>
 <h4 align="center">I build AI agents that reason, use tools and get real work done: LLMs + RAG + MCP on production cloud infrastructure.</h4>
 
 <p align="center">
