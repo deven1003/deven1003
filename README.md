@@ -157,12 +157,12 @@
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30d/512.gif" alt="🌍" width="32" /> Latest AI News
 
 <!-- BLOG-POST-LIST:START -->
+- [Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator)
+- [Nothing’s Ear Note is a meeting recorder in a nice pair of headphones](https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones)
+- [The Verge’s 2026 in review](https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables)
+- [New York Times sues SpaceX over Grok copyright infringement](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright)
+- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)
 - [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
-- [Welcome to the age of AI paranoia](https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia)
-- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all)
-- [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
-- [YouTube is demonetizing AI music](https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music)
-- [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
 <!-- BLOG-POST-LIST:END -->
 
 <img src="./icon/rainbow-line.gif" width="100%" alt="" />
