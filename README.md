@@ -157,12 +157,12 @@
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30d/512.gif" alt="🌍" width="32" /> Latest AI News
 
 <!-- BLOG-POST-LIST:START -->
+- [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)
+- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)
+- [DOJ links Megaspeed to alleged Nvidia chip smuggling](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj)
+- [Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)
+- [Canva’s new AI agent can design across its entire platform](https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch)
 - [Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator)
-- [Nothing’s Ear Note is a meeting recorder in a nice pair of headphones](https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones)
-- [The Verge’s 2026 in review](https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables)
-- [New York Times sues SpaceX over Grok copyright infringement](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright)
-- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)
-- [Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
 <!-- BLOG-POST-LIST:END -->
 
 <img src="./icon/rainbow-line.gif" width="100%" alt="" />
