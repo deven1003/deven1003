@@ -157,12 +157,12 @@
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30d/512.gif" alt="🌍" width="32" /> Latest AI News
 
 <!-- BLOG-POST-LIST:START -->
+- [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)
+- [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games)
+- [Our favorite Installer things of 2026](https://www.theverge.com/tech/1059462/best-things-installer-2026)
 - [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
 - [FTC and DOJ say that reverse acquihires need to go through antitrust review](https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust)
 - [Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses)
-- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
-- [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)
-- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
 <!-- BLOG-POST-LIST:END -->
 
 <img src="./icon/rainbow-line.gif" width="100%" alt="" />
