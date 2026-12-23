@@ -157,12 +157,12 @@
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30d/512.gif" alt="🌍" width="32" /> Latest AI News
 
 <!-- BLOG-POST-LIST:START -->
+- [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)
+- [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)
+- [Friend’s AI pendant is now $999 per month](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999)
 - [Meta is glasslighting me on smart glasses privacy](https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses)
 - [No human in the loop](https://www.theverge.com/features/1055139/no-human-in-the-loop)
 - [This $99 phone has a vibe-codable OS](https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os)
-- [Grammarly settles lawsuit from authors over its AI ‘expert review’ feature](https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement)
-- [Mathematicians challenge OpenAI to show its receipts](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)
-- [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)
 <!-- BLOG-POST-LIST:END -->
 
 <img src="./icon/rainbow-line.gif" width="100%" alt="" />
