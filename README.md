@@ -157,12 +157,12 @@
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f30d/512.gif" alt="🌍" width="32" /> Latest AI News
 
 <!-- BLOG-POST-LIST:START -->
+- [Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)
 - [Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)
 - [The night sky is not your server farm](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky)
 - [OpenAI resumes testing model that wrote poetry and held a wedding](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)
 - [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)
 - [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)
-- [Friend’s AI pendant is now $999 per month](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999)
 <!-- BLOG-POST-LIST:END -->
 
 <img src="./icon/rainbow-line.gif" width="100%" alt="" />
